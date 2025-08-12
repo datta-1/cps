@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display PDF in HTML</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .pdf-container {
+            width: 100%;
+            height: 100vh; /* Full screen height */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Method 1: Using embed -->
+    <embed src="cps.pdf" type="application/pdf" class="pdf-container">
+
+    <!-- Method 2: Using iframe (uncomment to use) -->
+    <!--
+    <iframe src="yourfile.pdf" class="pdf-container"></iframe>
+    -->
+
+    <!-- Method 3: Using object (uncomment to use) -->
+    <!--
+    <object data="yourfile.pdf" type="application/pdf" class="pdf-container"></object>
+    -->
+
+</body>
+</html>
